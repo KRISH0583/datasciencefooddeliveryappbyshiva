@@ -9,7 +9,7 @@ python train.py
 
 For local retraining, place `dubai_food_delivery_time.csv` alongside `train.py`; the dataset is intentionally not committed.
 
-Run the Streamlit app locally after the saved model is available:
+Run the Streamlit app locally after the saved model is available. Clients enter order details in the form and receive an individual estimate; no CSV upload is required:
 
 ```powershell
 streamlit run app.py
